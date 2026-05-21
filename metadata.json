@@ -1,0 +1,6 @@
+{
+  "name": "Retofy Media",
+  "description": "AI-Powered Digital Marketing & Website Development Agency. Create high-converting web experiences, manage automated campaigns, and qualify inbound leads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
